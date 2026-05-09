@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/main.scss" />
+    <title>Document</title>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th rowspan="2">Призвіще</th>
+        <th rowspan="2">Ім'я</th>
+        <th colspan="4">Предмети</th>
+      </tr>
+      <tr>
+        <th>Математика</th>
+        <th>Українська мова</th>
+        <th>Англійська мова</th>
+        <th>Німецька мова</th>
+      </tr>
+      <tr class="last">
+        <td colspan="6">
+          <button>Додати</button>
+        </td>
+      </tr>
+    </table>
+    <button class="openmodal">Open Modal</button>
+    <div class="overlay closed">
+      <div class="modal modalClosed">
+        <h2>Учнівська Форма</h2>
+        <button class="closeButton">close</button>
+        <form class="userform" action="text.html">
+          <div class="inputt">
+            <label for="name">Ваше ім'я</label>
+            <input
+              name="name"
+              placeholder="Наприклад: Іван"
+              id="name"
+              type="text"
+            />
+          </div>
+          <div class="inputt">
+            <label for="surname">Ваше прізвище</label>
+            <input
+              name="surname"
+              placeholder="Наприклад: Петренко"
+              id="surname"
+              type="text"
+            />
+          </div>
+          <div class="inputt">
+            <label for="age">Ваш вік</label>
+            <input placeholder="Наприклад: 25" id="age" type="number" />
+          </div>
+          <div class="radio">
+            <div class="inputt">
+              <label for="math">Математика</label>
+              <input id="math" type="checkbox" name="math" />
+            </div>
+            <div class="inputt">
+              <label for="ukr">Українська мова</label>
+              <input id="ukr" type="checkbox" name="ukr" />
+            </div>
+            <div class="inputt">
+              <label for="eng">Англійська мова</label>
+              <input id="eng" type="checkbox" name="eng" />
+            </div>
+            <div class="inputt">
+              <label for="deu">Німецька мова</label>
+              <input id="deu" type="checkbox" name="deu" />
+            </div>
+            <div class="inputt">
+              <label for="phy">Фізика</label>
+              <input id="phy" type="checkbox" name="skills" />
+            </div>
+            <div class="inputt">
+              <label for="chem">Хімія</label>
+              <input id="chem" type="checkbox" name="skills" />
+            </div>
+            <div class="inputt">
+              <label for="bio">Біологія</label>
+              <input id="bio" type="checkbox" name="skills" />
+            </div>
+          </div>
+          <div>
+            <button type="submit" class="submit">Відправити дані</button>
+          </div>
+          <div>
+            <button type="button" class="reject">Відхилити</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

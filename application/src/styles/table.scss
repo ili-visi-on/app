@@ -1,0 +1,16 @@
+table {
+  border-collapse: collapse;
+  & th,
+  & td {
+    border: 1px solid black;
+  }
+  & .last td {
+    text-align: center;
+  }
+  & .yes {
+    background-color: green;
+  }
+  & .no {
+    background-color: red;
+  }
+}

@@ -1,0 +1,5 @@
+directories:
+  output: ./dist
+extraResources:
+  - from: ../application/dist
+    to: ./application/dist
